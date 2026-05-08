@@ -1,0 +1,95 @@
+h1 {
+  size: 48px;
+  color: white;
+  white-space: nowrap;
+}
+
+h2 {
+  size: 30px;
+  color: black;
+}
+
+.horizontal-flex {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.vertical-flex {
+  display: flex;
+  flex-direction: column;
+}
+
+#profile-text {
+  justify-items: left;
+}
+
+header {
+  background-color: #BB86FC;
+  height: 150px;
+  margin-bottom: 25px;
+}
+
+#logo {
+  flex-basis: 75%;
+  margin: 10px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.fake-button {
+  display: flex;
+  flex-direction: row;
+  background-color: #BB86FC;
+  border: 1px solid black;
+  margin-bottom: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.fake-button:hover {
+  cursor: pointer;
+}
+
+.big-button {
+  font-size: 38px;
+  font-weight: bold;
+  width: 250px;
+  height: 75px;
+}
+
+.small-button {
+  font-size: 18px;
+  font-weight: bold;
+  width: 100px;
+  height: 30px;
+}
+
+#announcement {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  max-width: 35vw;
+  margin-right: 5vw;
+}
+
+#profile {
+  margin-right: 3vw;
+}
+
+#profile-image {
+  flex-basis: 75%;
+  margin: 10px;
+}
+
+a.fake-button {
+  color: black;
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
